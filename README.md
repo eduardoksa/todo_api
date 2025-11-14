@@ -1,24 +1,9 @@
-# README
+### Para iniciar o sistema rode:
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+#### make start
+Ele se encarregará de fazer o sistema subir na porta 3000 da sua máquina
 
-Things you may want to cover:
+### Para rodar os testes use:
 
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+#### make test
+Ele rodará os testes
