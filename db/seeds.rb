@@ -1,9 +1,19 @@
-# This file should ensure the existence of records required to run the application in every environment (production,
-# development, test). The code here should be idempotent so that it can be executed at any point in every environment.
-# The data can then be loaded with the bin/rails db:seed command (or created alongside the database with db:setup).
-#
-# Example:
-#
-#   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
-#     MovieGenre.find_or_create_by!(name: genre_name)
-#   end
+design_ui = Todo.create!(
+  title: "Design da Interface do Usuário",
+  due_date: Date.parse("2025-12-01"),
+  status: "completed"
+)
+
+Todo.create!(
+  title: "Desenvolvimento Frontend",
+  due_date: Date.parse("2025-12-05"),
+  status: "in_progress",
+  parent_id: design_ui.id
+)
+
+Todo.create!(
+  title: "Desenvolvimento da API Backend",
+  due_date: Date.parse("2025-12-03"),
+  status: "pending",
+  parent_id: design_ui.id
+)
